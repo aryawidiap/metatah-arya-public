@@ -16,4 +16,4 @@ I got to tinker around with vanilla CSS when making the fade in animation of the
 
 Additionally, the sound and the graphics were also made by me, though the background image is a texture made from manipulating an image from Pixabay (I forgot which one exactly).
 
-*Detailed breakdown of the code is in construction.*
+🚧*Detailed breakdown of the code is still in construction.*🚧
