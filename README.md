@@ -16,4 +16,16 @@ I got to tinker around with vanilla CSS when making the fade in animation of the
 
 Additionally, the sound and the graphics were also made by me, though the background image is a texture made from manipulating an image from Pixabay (I forgot which one exactly).
 
-🚧*Detailed breakdown of the code is still in construction.*🚧
+## Project Previews
+
+The following screen appears when you first open the page.
+
+![Opening card](/readme_assets/opening_card.jpeg)
+
+After clicking on the "Klik untuk Buka Undangan" button, the following page will be shown.
+
+![Opening statement of the invitation](/readme_assets/opening_statement.jpg)
+
+![Participants of the event](/readme_assets/participant_name.jpg)
+
+![Details of the event](/readme_assets/event_details.jpg)
