@@ -29,3 +29,7 @@ After clicking on the "Klik untuk Buka Undangan" button, the following page will
 ![Participants of the event](/readme_assets/participant_name.jpg)
 
 ![Details of the event](/readme_assets/event_details.jpg)
+
+## Video Demo
+
+[![Video Demo Thumbnail](/readme_assets/youtube_preview.jpeg)](https://youtu.be/yBMCV8MaWGg)
